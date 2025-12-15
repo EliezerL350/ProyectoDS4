@@ -7,7 +7,7 @@
       "RelativeMoniker": "D:0:0:{B37CEFD5-075C-4632-94D7-696E29CC17A5}|GestionDeTareas\\GestionDeTareas.csproj|solutionrelative:gestiondetareas\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B37CEFD5-075C-4632-94D7-696E29CC17A5}|GestionDeTareas\\GestionDeTareas.csproj|c:\\users\\eliezer\\desktop\\ds-v\\proyectods4\\gestiondetareas\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "AbsoluteMoniker": "D:0:0:{B37CEFD5-075C-4632-94D7-696E29CC17A5}|GestionDeTareas\\GestionDeTareas.csproj|C:\\Users\\Eliezer\\Desktop\\DS-V\\ProyectoDS4\\gestiondetareas\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
       "RelativeMoniker": "D:0:0:{B37CEFD5-075C-4632-94D7-696E29CC17A5}|GestionDeTareas\\GestionDeTareas.csproj|solutionrelative:gestiondetareas\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
     }
   ],
@@ -30,8 +30,7 @@
               "RelativeToolTip": "GestionDeTareas\\Site.Master",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-12-13T04:21:42.902Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-13T04:21:42.902Z"
             },
             {
               "$type": "Document",
@@ -41,7 +40,7 @@
               "RelativeDocumentMoniker": "GestionDeTareas\\Web.config",
               "ToolTip": "C:\\Users\\Eliezer\\Desktop\\DS-V\\ProyectoDS4\\GestionDeTareas\\Web.config",
               "RelativeToolTip": "GestionDeTareas\\Web.config",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAowHwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAowHwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
               "WhenOpened": "2025-12-12T05:01:18.479Z",
               "EditorCaption": ""
