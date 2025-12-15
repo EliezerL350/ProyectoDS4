@@ -72,3 +72,151 @@ C:\Users\Admin\source\repos\DS4\GestionDeTareas\GestionDeTareas\obj\Debug\Gestio
 C:\Users\Admin\source\repos\DS4\GestionDeTareas\GestionDeTareas\obj\Debug\GestionD.81D48372.Up2Date
 C:\Users\Admin\source\repos\DS4\GestionDeTareas\GestionDeTareas\obj\Debug\GestionDeTareas.dll
 C:\Users\Admin\source\repos\DS4\GestionDeTareas\GestionDeTareas\obj\Debug\GestionDeTareas.pdb
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\GestionDeTareas.dll.config
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\GestionDeTareas.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\GestionDeTareas.pdb
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\csc.exe
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\csc.exe.config
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\csc.rsp
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\csi.exe
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\csi.exe.config
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\csi.rsp
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.AppContext.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Console.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.IO.Compression.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Net.Http.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.ValueTuple.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\vbc.exe
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\vbc.exe.config
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\vbc.rsp
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\VBCSCompiler.exe
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Antlr3.Runtime.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Newtonsoft.Json.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\System.Web.Optimization.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\WebGrease.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\System.Web.Optimization.xml
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Newtonsoft.Json.xml
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Antlr3.Runtime.pdb
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\es\System.Web.Optimization.resources.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\bin\es\Microsoft.AspNet.FriendlyUrls.resources.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\obj\Debug\GestionDeTareas.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\obj\Debug\GestionDeTareas.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\obj\Debug\GestionD.81D48372.Up2Date
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\obj\Debug\GestionDeTareas.dll
+C:\Users\Admin\OneDrive - Universidad Tecnológica de Panamá\Escritorio\GitHub\ProyectoDS4\GestionDeTareas\obj\Debug\GestionDeTareas.pdb
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\GestionDeTareas.dll.config
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\GestionDeTareas.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\GestionDeTareas.pdb
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\csc.exe
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\csc.exe.config
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\csc.rsp
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\csi.exe
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\csi.exe.config
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\csi.rsp
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.AppContext.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Console.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.IO.Compression.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Net.Http.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.ValueTuple.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\vbc.exe
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\vbc.exe.config
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\vbc.rsp
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\VBCSCompiler.exe
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Antlr3.Runtime.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Microsoft.AspNet.FriendlyUrls.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Microsoft.AspNet.Web.Optimization.WebForms.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Microsoft.ScriptManager.MSAjax.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Microsoft.ScriptManager.WebForms.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Newtonsoft.Json.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\System.Web.Optimization.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\WebGrease.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Antlr3.Runtime.pdb
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Newtonsoft.Json.xml
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\System.Web.Optimization.xml
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Microsoft.AspNet.FriendlyUrls.xml
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\es\System.Web.Optimization.resources.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\bin\es\Microsoft.AspNet.FriendlyUrls.resources.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\obj\Debug\GestionDeTareas.csproj.AssemblyReference.cache
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\obj\Debug\GestionDeTareas.csproj.CoreCompileInputs.cache
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\obj\Debug\GestionD.81D48372.Up2Date
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\obj\Debug\GestionDeTareas.dll
+C:\Users\Eliezer\Desktop\DS-V\ProyectoDS4\GestionDeTareas\obj\Debug\GestionDeTareas.pdb
