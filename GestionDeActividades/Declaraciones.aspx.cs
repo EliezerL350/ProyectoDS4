@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Configuration;
 using System.Data.SqlClient;
+using System.Web.UI;
 using System.Web.UI.WebControls;
 
 namespace GestionDeActividades
@@ -23,9 +24,8 @@ namespace GestionDeActividades
             {
                 SqlCommand cmd = new SqlCommand(
                     @"SELECT id_declaracion, fecha_solicitud, cliente,
-                             declaracion, documento_de_embarque, ot, observaciones
-                      FROM Declaracion
-                      ORDER BY fecha_solicitud DESC", con);
+                    declaracion, documento_de_embarque, ot,
+                    estado, observaciones FROM Declaracion ORDER BY fecha_solicitud DESC", con);
 
                 con.Open();
                 gvDeclaraciones.DataSource = cmd.ExecuteReader();
@@ -87,20 +87,50 @@ namespace GestionDeActividades
         protected void gvDeclaraciones_RowDeleting(object sender, GridViewDeleteEventArgs e)
         {
             int id = (int)gvDeclaraciones.DataKeys[e.RowIndex].Value;
+            string estado = "";
 
+            using (SqlConnection con = new SqlConnection(connStr))
+            {
+                SqlCommand cmdEstado = new SqlCommand(
+                    "SELECT estado FROM Declaracion WHERE id_declaracion=@id", con);
+                cmdEstado.Parameters.AddWithValue("@id", id);
+
+                con.Open();
+                estado = cmdEstado.ExecuteScalar().ToString();
+            }
+            if (estado == "Finalizado")
+            {
+                lblMensaje.Text = "No se puede eliminar una declaración finalizada";
+                lblMensaje.CssClass = "text-danger";
+                return;
+            }
             using (SqlConnection con = new SqlConnection(connStr))
             {
                 SqlCommand cmd = new SqlCommand(
                     "DELETE FROM Declaracion WHERE id_declaracion=@id", con);
 
                 cmd.Parameters.AddWithValue("@id", id);
-
                 con.Open();
                 cmd.ExecuteNonQuery();
             }
-
             lblMensaje.Text = "Declaración eliminada correctamente";
+            lblMensaje.CssClass = "text-success";
             CargarDeclaraciones();
         }
+
+        protected void gvDeclaraciones_RowDataBound(object sender, GridViewRowEventArgs e)
+        {
+            if (e.Row.RowType == DataControlRowType.DataRow)
+            {
+                string estado = DataBinder.Eval(e.Row.DataItem, "estado").ToString();
+
+                if (estado == "Finalizado")
+                {
+                    // Oculta botones Editar y Eliminar
+                    e.Row.Cells[e.Row.Cells.Count - 1].Controls.Clear();
+                }
+            }
+        }
+
     }
 }

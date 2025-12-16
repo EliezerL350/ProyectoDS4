@@ -1,0 +1,44 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="AdminMaster.master.cs"
+    Inherits="GestionDeActividades.Admin.AdminMaster" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Administrador</title>
+    <style>
+        body { margin: 0; font-family: Arial; }
+        .layout { display: flex; height: 100vh; }
+        .menu {
+            width: 220px;
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+        }
+        .menu a {
+            color: white;
+            display: block;
+            margin: 10px 0;
+            text-decoration: none;
+        }
+        .content {
+            flex: 1;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+<form runat="server">
+    <div class="layout">
+        <div class="menu">
+            <h3>Admin</h3>
+            <a href="DeclaracionesPendientes.aspx">Pendientes</a>
+            <a href="DeclaracionesFinalizadas.aspx">Finalizadas</a>
+        </div>
+        <div class="content">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+    </div>
+</form>
+</body>
+</html>
+

@@ -17,7 +17,9 @@
     OnRowEditing="gvDeclaraciones_RowEditing"
     OnRowUpdating="gvDeclaraciones_RowUpdating"
     OnRowCancelingEdit="gvDeclaraciones_RowCancelingEdit"
-    OnRowDeleting="gvDeclaraciones_RowDeleting">
+    OnRowDeleting="gvDeclaraciones_RowDeleting"
+    OnRowDataBound="gvDeclaraciones_RowDataBound">
+
 
     <Columns>
 
@@ -33,6 +35,8 @@
         <asp:BoundField DataField="ot" HeaderText="OT" />
 
         <asp:BoundField DataField="observaciones" HeaderText="Observaciones" />
+
+        <asp:BoundField DataField="estado" HeaderText="Estado" ReadOnly="true" />
 
         <asp:CommandField ShowEditButton="true" ShowDeleteButton="true" />
 

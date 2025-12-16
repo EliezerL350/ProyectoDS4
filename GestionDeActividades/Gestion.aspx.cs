@@ -50,8 +50,14 @@ namespace GestionDeActividades
         {
             using (SqlConnection con = new SqlConnection(connStr))
             {
-                SqlCommand cmd = new SqlCommand(
-                    "SELECT * FROM Gestion WHERE id_declaracion=@id", con);
+                SqlCommand cmd = new SqlCommand(@"
+            SELECT 
+                fecha_inicio,
+                categoria,
+                cantidad_de_lineas,
+                observaciones
+            FROM Gestion
+            WHERE id_declaracion = @id", con);
 
                 cmd.Parameters.AddWithValue("@id", ddlDeclaracion.SelectedValue);
 
@@ -60,6 +66,7 @@ namespace GestionDeActividades
                 gvGestiones.DataBind();
             }
         }
+
 
         protected void btnGuardar_Click(object sender, EventArgs e)
         {
